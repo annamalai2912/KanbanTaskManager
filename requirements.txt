@@ -1,0 +1,22 @@
+# Core dependencies for Task Manager App
+
+# Kivy framework for cross-platform GUI
+Kivy>=2.2.0
+
+# Plyer for cross-platform notifications and native features
+plyer>=2.1.0
+
+# For date/time handling (usually included in Python standard library)
+# python-dateutil>=2.8.0
+
+# Optional: For enhanced JSON handling
+# ujson>=5.7.0
+
+# Optional: For better performance with large datasets
+# cython>=0.29.0
+
+# Development dependencies (uncomment for development)
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+# black>=23.0.0
+# flake8>=6.0.0
