@@ -1,4 +1,4 @@
-# 📱 Task Manager - Cross-Platform Mobile & Desktop App
+# 📱 Kanaban Task Manager - Cross-Platform Mobile & Desktop App
 
 A feature-rich, cross-platform Task Manager application built with **Kivy** for Android, iOS, Windows, macOS, and Linux.
 
@@ -9,10 +9,10 @@ A feature-rich, cross-platform Task Manager application built with **Kivy** for 
 
 ## ✨ Features
 
-### 📋 Task Management
+### 📋 Kanaban Task Management
 - ✅ **Add, edit, delete tasks** with rich details
 - 📝 Task **title, description, category, priority, and due date**
-- ☑️ **Mark tasks as completed** with checkbox or swipe gesture
+- ☑️ **Drag & drop tasks between columns (planned/future enhancement)Mark tasks as completed** with checkbox or swipe gesture
 - 🎨 **Color-coded priorities** (Red=High, Orange=Medium, Green=Low)
 - 📱 **Mobile-friendly interface** with touch gestures
 
